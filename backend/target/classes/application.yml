@@ -1,0 +1,14 @@
+server:
+  port: 8080
+
+app:
+  openai:
+    apiKey: ${OPENAI_API_KEY:}
+    # If you prefer to disable AI and use fallback:
+    enabled: ${AI_ENABLED:true}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics

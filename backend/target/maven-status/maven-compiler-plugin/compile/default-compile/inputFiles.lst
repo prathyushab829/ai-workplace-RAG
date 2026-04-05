@@ -1,0 +1,9 @@
+/Users/prathyushaboddu/Documents/GitHub/c/ai-workplace-ops-assistant/backend/src/main/java/com/example/opsassistant/OpsAssistantApplication.java
+/Users/prathyushaboddu/Documents/GitHub/c/ai-workplace-ops-assistant/backend/src/main/java/com/example/opsassistant/config/CorsConfig.java
+/Users/prathyushaboddu/Documents/GitHub/c/ai-workplace-ops-assistant/backend/src/main/java/com/example/opsassistant/controller/RequestController.java
+/Users/prathyushaboddu/Documents/GitHub/c/ai-workplace-ops-assistant/backend/src/main/java/com/example/opsassistant/model/AiTriageResult.java
+/Users/prathyushaboddu/Documents/GitHub/c/ai-workplace-ops-assistant/backend/src/main/java/com/example/opsassistant/model/CreateRequestDto.java
+/Users/prathyushaboddu/Documents/GitHub/c/ai-workplace-ops-assistant/backend/src/main/java/com/example/opsassistant/model/UpdateStatusDto.java
+/Users/prathyushaboddu/Documents/GitHub/c/ai-workplace-ops-assistant/backend/src/main/java/com/example/opsassistant/model/WorkRequest.java
+/Users/prathyushaboddu/Documents/GitHub/c/ai-workplace-ops-assistant/backend/src/main/java/com/example/opsassistant/service/AiService.java
+/Users/prathyushaboddu/Documents/GitHub/c/ai-workplace-ops-assistant/backend/src/main/java/com/example/opsassistant/service/InMemoryStore.java
